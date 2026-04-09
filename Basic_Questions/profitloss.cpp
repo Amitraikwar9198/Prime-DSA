@@ -6,8 +6,18 @@ int main(){
     cin>>cp;
     cout<<"Enter the selling price : ";
     cin>>sp;
-    profit = cp-sp;
-    cout<<"profit"<<profit;
+if (sp > cp) {
+        profit = sp - cp;
+        cout << "Profit = " << profit << endl;
+    }
+    else if (cp > sp) {
+        loss = cp - sp;
+        cout << "Loss = " << loss << endl;
+    }
+    else {
+        cout << "No Profit, No Loss" << endl;
+    }
+
     return 0;
 
 }
